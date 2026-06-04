@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Precision Farming in Nepal: A Machine Learning Perspective"
+message: "If you use this repository, please cite the associated research paper."
+type: software
+authors:
+  - family-names: Giri
+    given-names: Anam
+  - family-names: Sapkota
+    given-names: Rabin
+  - family-names: Shrestha
+    given-names: Raunak
+  - family-names: Shrestha
+    given-names: Prathama
+  - family-names: Paudel
+    given-names: Darshan
+  - family-names: Pokharel
+    given-names: Ashwina
+repository-code: "https://github.com/anamgiri/uunchai"
+date-released: "2024-12-01"
+keywords:
+  - precision farming
+  - Nepal
+  - crop recommendation
+  - fertilizer recommendation
+  - plant disease prediction
+  - convolutional neural network
+  - machine learning
